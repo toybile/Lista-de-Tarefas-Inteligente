@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Lista de Tarefas Inteligente</title>
+
+        <link rel="stylesheet" href="./style/style.css">
+    </head>
+
+    <body>
+        <main class="app">
+            <header class="header">
+                <h1>Lista de Tarefas Inteligente</h1>
+                <p>
+                    Adicione, conclua, exclua e mantenha suas tarefas salvas no navegador.
+                </p>
+            </header>
+
+            <section class="content">
+                <div class="task-form">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Digite uma tarefa"
+                        aria-label="Digite uma tarefa"
+                    />
+
+                    <button class="add-btn" id="addBtn">
+                        Adicionar
+                    </button>
+                </div>
+
+                <div class="message" id="message"></div>
+
+                <div class="stats">
+                    <div class="stat">
+                        Total: <strong id="totalCount">0</strong>
+                    </div>
+
+                    <div class="stat">
+                        Concluídas: <strong id="doneCount">0</strong>
+                    </div>
+
+                    <div class="stat">
+                        Pendentes: <strong id="pendingCount">0</strong>
+                    </div>
+                </div>
+
+                <ul class="task-list" id="taskList"></ul>
+
+                <div class="empty-state" id="emptyState">
+                    Nenhuma tarefa cadastrada ainda.
+                </div>
+            </section>
+        </main>
+
+        <script src="./script/script.js"></script>
+    </body>
+</html>
